@@ -1,0 +1,120 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto';
+}
+.content{
+    padding: 0 300px;
+}
+#section-1{
+    display: flex;
+    flex-direction: column;
+    background-color: #1f2937;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 24px;
+    color: #f9faf8;
+}
+.menu, p{
+    font-size: 18px;
+    color: #e5e7eb;
+}
+h2{
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+}
+.menu{
+    display: flex;
+    list-style-type: none;
+    gap: 16px;
+}
+.bottom-part{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    margin-top: 36px;
+    margin-bottom: 72px;
+    width: 100%;
+}
+.bottom-part h2{
+    margin-bottom: 8px;
+}
+.bottom-part p{
+    margin-bottom: 16px;
+}
+.sign-up-btn{
+    background-color: #3882f6;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 20px;
+    color: #f9faf8;
+}
+.bottom-part .placeholder-image{
+    width: 100%;
+    height: 200px;
+    background-color: grey;
+}
+
+#section-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 16px 0 64px 0;
+}
+#section-2 h2{
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+}
+.illustration-list{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    padding: 0;
+    margin-top: 16px;
+    width: 100%;
+}
+.illustration-list li{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    text-align: center;
+}
+.image-border{
+    border: 2px solid #3882f6;
+    border-radius: 8px;
+    height: 150px;
+    width: 150px;
+}
+.illustration-list li p{
+    width: 150px;
+    font-size: 18px;
+    color: #1f2937;
+}
+
+#section-3{
+    background-color: #e5e7eb;
+}
+.quotes{
+    padding: 64px 32px;
+}
+.quote{
+    font-size: 36px;
+    font-weight: 300;
+    color: #1f2937;
+}
+.author{
+    font-size: 28px;
+    font-weight: 900;
+    color: #1f2937;
+    text-align: right;
+}
