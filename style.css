@@ -118,3 +118,32 @@ h2{
     color: #1f2937;
     text-align: right;
 }
+#section-4{
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+.cta-card{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #3882f6;
+    border-radius: 16px;
+    padding: 8px 32px;
+}
+.cta-title{
+    margin-bottom: 0;
+    padding-bottom: 0;
+    font-size: 36px;
+}
+.cta-text{
+    font-size: 18px;
+}
+.cta-btn{
+    border: 2px solid #f9faf8;
+    border-radius: 8px;
+    padding: 16px 40px;
+    background-color: #3882f6;
+    color: #f9faf8;
+    font-size: 24px;
+    font-weight: 600;
+}
