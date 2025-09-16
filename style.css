@@ -50,16 +50,16 @@ h2{
     margin-bottom: 16px;
 }
 .sign-up-btn{
+    font-size: 18px;
     background-color: #3882f6;
     border: none;
     border-radius: 8px;
     padding: 8px 20px;
     color: #f9faf8;
 }
-.bottom-part .placeholder-image{
-    width: 100%;
-    height: 200px;
-    background-color: grey;
+.placeholder-image img{
+    width: auto;
+    height: 250px;
 }
 
 #section-2{
@@ -94,6 +94,11 @@ h2{
     border-radius: 8px;
     height: 150px;
     width: 150px;
+    overflow: hidden;
+}
+.image-border img{
+    height: 150px;
+    width: auto;
 }
 .illustration-list li p{
     width: 150px;
